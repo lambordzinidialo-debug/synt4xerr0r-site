@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Synt4xErr0r</title>
+<meta name="claude:search" content="Неоновая фиолетовая страница-анонс Synt4xErr0r: скоро выйдет бесплатный скрипт для Murder Mystery 2 (Roblox). Дата релиза пока неизвестна. На странице обещания по безопасности, раздел о конфиденциальности, ссылка на Telegram-канал и панель смены оттенка неона. Стиль киберпанк, синтвейв.">
+<meta name="description" content="Synt4xErr0r: скоро выйдет бесплатный и безопасный скрипт для Murder Mystery 2. Новости и дата релиза в Telegram.">
+<meta property="og:title" content="Synt4xErr0r: скоро скрипт для Murder Mystery 2">
+<meta property="og:description" content="Бесплатно, безопасно, конфиденциально. Следите за выходом в Telegram.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Russo+One&family=Exo+2:wght@300;400;600&display=swap">
+<style>
+:root{
+  color-scheme:dark;
+  --h:275; --glow:1;
+  --accent:hsl(var(--h) 100% 66%);
+  --accent2:hsl(calc(var(--h) + 40) 100% 70%);
+  --deep:hsl(var(--h) 90% 38%);
+  --bg:hsl(calc(var(--h) + 5) 55% 5%);
+  --panel:hsl(var(--h) 50% 10% / .65);
+  --text:hsl(var(--h) 40% 92%);
+  --muted:hsl(var(--h) 25% 72%);
+  --f-title:"Orbitron","Arial Black",sans-serif;
+  --f-head:"Russo One","Impact",sans-serif;
+  --f-body:"Exo 2","Segoe UI",Arial,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--f-body);font-size:18px;line-height:1.7;overflow-x:hidden;transition:background .6s}
+canvas#fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.grid{position:fixed;left:-50%;right:-50%;bottom:0;height:55vh;z-index:0;pointer-events:none;
+  background:
+   linear-gradient(var(--accent) 1px,transparent 1px) 0 0/100% 60px,
+   linear-gradient(90deg,var(--accent) 1px,transparent 1px) 0 0/60px 100%;
+  opacity:calc(.22*var(--glow));transform:perspective(380px) rotateX(62deg);transform-origin:bottom;
+  -webkit-mask-image:linear-gradient(transparent,#000 70%);mask-image:linear-gradient(transparent,#000 70%);
+  animation:move 3s linear infinite}
+@keyframes move{to{background-position:0 60px,60px 0}}
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 22px 120px}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.logo{font-family:var(--f-title);font-weight:900;font-size:clamp(34px,10.5vw,84px);letter-spacing:.02em;margin:0;position:relative;
+  color:var(--text);
+  text-shadow:0 0 calc(8px*var(--glow)) var(--accent),0 0 calc(24px*var(--glow)) var(--accent),0 0 calc(60px*var(--glow)) var(--deep);
+  animation:flicker 5s infinite}
+.logo::before,.logo::after{content:attr(data-t);position:absolute;left:0;top:0;width:100%;overflow:hidden;opacity:.8}
+.logo::before{color:var(--accent2);text-shadow:none;animation:g1 3.2s infinite steps(1)}
+.logo::after{color:#ff3df2;text-shadow:none;animation:g2 3.2s infinite steps(1)}
+@keyframes g1{0%,88%,100%{clip-path:inset(0 0 100% 0);transform:none}90%{clip-path:inset(10% 0 55% 0);transform:translate(-5px)}94%{clip-path:inset(60% 0 8% 0);transform:translate(4px)}}
+@keyframes g2{0%,86%,100%{clip-path:inset(0 0 100% 0);transform:none}89%{clip-path:inset(45% 0 30% 0);transform:translate(5px)}96%{clip-path:inset(5% 0 75% 0);transform:translate(-4px)}}
+@keyframes flicker{0%,18%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.75}}
+.sub{font-family:var(--f-head);font-size:clamp(15px,4vw,22px);color:var(--accent2);margin:22px 0 0;min-height:1.6em;text-shadow:0 0 calc(12px*var(--glow)) var(--accent2)}
+.sub i{display:inline-block;width:.6ch;height:1em;background:var(--accent2);vertical-align:-2px;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hint{margin-top:44px;font-size:14px;color:var(--muted);animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+h2{font-family:var(--f-head);font-weight:400;font-size:clamp(26px,6.5vw,40px);line-height:1.2;margin:0 0 20px;
+  background:linear-gradient(90deg,var(--accent2),var(--accent) 45%,#ff6df5);background-size:200% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 calc(10px*var(--glow)) var(--accent));animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+section{margin:70px 0}
+p{margin:0 0 18px;color:var(--muted)}
+p b{color:var(--text);font-weight:600;text-shadow:0 0 calc(10px*var(--glow)) var(--accent)}
+.lead{font-size:clamp(19px,4.6vw,24px);line-height:1.6;color:var(--text);font-weight:300;border-left:3px solid var(--accent);padding-left:18px;box-shadow:-8px 0 calc(24px*var(--glow)) -12px var(--accent)}
+.cards{display:grid;gap:14px;margin-top:26px}
+.card{background:var(--panel);border:1px solid hsl(var(--h) 100% 66% / .45);border-radius:16px;padding:18px 20px;backdrop-filter:blur(8px);
+  box-shadow:0 0 calc(22px*var(--glow)) hsl(var(--h) 100% 60% / .22),inset 0 0 calc(20px*var(--glow)) hsl(var(--h) 100% 60% / .08);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 0 calc(34px*var(--glow)) hsl(var(--h) 100% 60% / .5)}
+.card h3{font-family:var(--f-head);font-weight:400;font-size:20px;margin:0 0 6px;color:var(--accent2);text-shadow:0 0 calc(10px*var(--glow)) var(--accent2)}
+.card p{margin:0;font-size:16px;line-height:1.55}
+.quote{font-family:var(--f-title);font-weight:700;font-size:clamp(20px,5.2vw,32px);line-height:1.35;text-align:center;color:var(--text);text-shadow:0 0 calc(18px*var(--glow)) var(--accent),0 0 calc(44px*var(--glow)) var(--deep)}
+.rv{opacity:0;transform:translateY(26px);filter:blur(6px);transition:opacity .9s,transform .9s,filter .9s}
+.rv.on{opacity:1;transform:none;filter:none}
+footer{text-align:center;color:var(--muted);font-size:14px;margin-top:80px}
+footer span{font-family:var(--f-title);color:var(--accent);text-shadow:0 0 calc(10px*var(--glow)) var(--accent)}
+/* customizer */
+.cz{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:5;font-family:var(--f-body)}
+.cz>button{width:54px;height:54px;border-radius:50%;border:1px solid var(--accent);background:var(--panel);color:var(--accent);font-size:22px;cursor:pointer;backdrop-filter:blur(8px);
+  box-shadow:0 0 calc(20px*var(--glow)) var(--accent);transition:transform .4s}
+.cz.open>button{transform:rotate(90deg)}
+.pn{position:absolute;right:0;bottom:66px;width:min(280px,calc(100vw - 28px));padding:16px;border-radius:16px;background:hsl(var(--h) 50% 8% / .92);border:1px solid var(--accent);
+  box-shadow:0 0 calc(28px*var(--glow)) hsl(var(--h) 100% 60% / .4);backdrop-filter:blur(12px);opacity:0;transform:translateY(12px) scale(.96);pointer-events:none;transition:.3s}
+.cz.open .pn{opacity:1;transform:none;pointer-events:auto}
+.pn label{display:block;font-size:14px;color:var(--muted);margin:12px 0 6px}
+.pn label:first-child{margin-top:0}
+.sw{display:flex;gap:8px;flex-wrap:wrap}
+.sw button{width:32px;height:32px;border-radius:50%;border:2px solid transparent;cursor:pointer;background:hsl(var(--c) 100% 62%);box-shadow:0 0 10px hsl(var(--c) 100% 62%)}
+.sw button.a{border-color:#fff}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.tg{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:14px;color:var(--muted)}
+.tg button{padding:6px 14px;border-radius:999px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;font-family:inherit}
+.tg button.a{background:var(--accent);color:#120022}
+button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.calm *,.calm *::before,.calm *::after{animation:none!important}
+.calm #fx{display:none}
+.calm .rv{opacity:1;transform:none;filter:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.rv{opacity:1;transform:none;filter:none}}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;margin-bottom:26px;border-radius:999px;border:1px solid var(--accent);background:var(--panel);color:var(--accent2);font-family:var(--f-head);font-size:14px;box-shadow:0 0 calc(18px*var(--glow)) hsl(var(--h) 100% 60% / .45)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--accent2);box-shadow:0 0 calc(12px*var(--glow)) var(--accent2);flex:none;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.6);opacity:.5}}
+.status{display:flex;gap:14px;align-items:center;margin-top:26px;padding:16px 18px;border-radius:16px;border:1px dashed var(--accent);background:var(--panel)}
+.status b{display:block;color:var(--text)}
+.status small{color:var(--muted);font-size:15px;line-height:1.4;display:block;margin-top:2px}
+.note{margin-top:22px;font-size:15px;padding:14px 16px;border-radius:12px;background:hsl(var(--h) 100% 60% / .08);border:1px solid hsl(var(--h) 100% 66% / .3)}
+.cta{text-align:center}
+.cta small{display:block;margin-top:14px;color:var(--muted);font-size:14px}
+.btn{display:inline-block;margin-top:8px;padding:16px 34px;border-radius:999px;font-family:var(--f-head);font-size:18px;text-decoration:none;color:#14002a;background:linear-gradient(90deg,var(--accent2),var(--accent));
+  box-shadow:0 0 calc(30px*var(--glow)) var(--accent),0 0 calc(70px*var(--glow)) var(--deep);transition:transform .25s,box-shadow .25s;animation:throb 2.4s ease-in-out infinite}
+.btn:hover{transform:translateY(-3px) scale(1.04)}
+@keyframes throb{50%{box-shadow:0 0 calc(44px*var(--glow)) var(--accent),0 0 calc(100px*var(--glow)) var(--deep)}}
+a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn.tg{display:inline-flex;align-items:center;gap:12px;position:relative;overflow:hidden;font-size:19px;padding:17px 36px}
+.btn.tg::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:sweep 3.2s ease-in-out infinite}
+@keyframes sweep{0%,55%{left:-60%}100%{left:130%}}
+.tgrow{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+.tgrow code{font-family:var(--f-title);font-size:14px;color:var(--accent2);padding:8px 14px;border-radius:10px;border:1px solid hsl(var(--h) 100% 66% / .4);background:var(--panel)}
+.tgrow button{padding:8px 16px;border-radius:10px;border:1px solid var(--accent);background:transparent;color:var(--accent);font-family:inherit;font-size:14px;cursor:pointer;transition:background .2s,color .2s}
+.tgrow button:hover{background:var(--accent);color:#14002a}
+.fab{position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:5;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;text-decoration:none;font-family:var(--f-head);font-size:15px;color:#14002a;background:linear-gradient(90deg,var(--accent2),var(--accent));box-shadow:0 0 calc(22px*var(--glow)) var(--accent);opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .4s,transform .4s}
+.fab.show{opacity:1;transform:none;pointer-events:auto}
+.calm .btn.tg::after{display:none}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div class="grid"></div>
+<main>
+  <header class="hero">
+    <div class="badge"><span class="dot"></span>скоро выход</div>
+    <h1 class="logo" data-t="Synt4xErr0r">Synt4xErr0r</h1>
+    <p class="sub"><span id="ty"></span><i></i></p>
+    <div class="hint">листайте вниз ↓</div>
+  </header>
+
+  <section class="rv">
+    <h2>Новый скрипт для Murder Mystery 2</h2>
+    <p class="lead">Мы готовим скрипт для Murder Mystery 2: бесплатный, безопасный и сделанный с заботой о тех, кто им пользуется.</p>
+    <p>Без платных ключей, скрытых условий и навязчивой рекламы. Наша цель проста: <b>один из лучших бесплатных скриптов</b>, которому можно доверять.</p>
+    <div class="status"><span class="dot"></span><div><b>Дата выхода пока неизвестна</b><small>Как только она появится, мы сразу объявим её в Telegram.</small></div></div>
+  </section>
+
+  <section class="rv">
+    <h2>Что мы обещаем</h2>
+    <div class="cards">
+      <div class="card"><h3>Бесплатно</h3><p>Скрипт будет доступен всем и без оплаты. Никаких подписок и платных уровней.</p></div>
+      <div class="card"><h3>Безопасно</h3><p>В нём не будет вирусов, скрытого кода и ничего лишнего: только то, ради чего вы его запускаете.</p></div>
+      <div class="card"><h3>Честно и открыто</h3><p>Все новости, изменения и обновления мы публикуем в одном месте, без слухов и догадок.</p></div>
+    </div>
+  </section>
+
+  <section class="rv">
+    <h2>Конфиденциальность</h2>
+    <p class="lead">Ваши данные принадлежат только вам. Мы не собираем о вас ничего: ни лишнего, ни даже нужного.</p>
+    <div class="cards">
+      <div class="card"><h3>Никаких личных данных</h3><p>Мы не собираем и не храним ваши имена, почту, IP-адреса и другую личную информацию.</p></div>
+      <div class="card"><h3>Аккаунт остаётся вашим</h3><p>Мы никогда не попросим логин, пароль или код подтверждения от вашего аккаунта Roblox.</p></div>
+      <div class="card"><h3>Никакой слежки и передачи третьим лицам</h3><p>Мы ничего не продаём и никому не передаём. Нам нечего скрывать, поэтому и скрывать мы не будем.</p></div>
+    </div>
+    <p class="note">Если кто-то от нашего имени просит ваши данные или деньги, это не мы. Проверяйте новости только в официальном канале.</p>
+  </section>
+
+  <section class="rv cta">
+    <h2>Следите за выходом</h2>
+    <p>В нашем Telegram-канале вы первыми узнаете дату релиза, увидите, как продвигается работа, и получите все новости об обновлениях.</p>
+    <a class="btn tg" href="https://t.me/Synt4xErr0rr" target="_blank" rel="noopener noreferrer" aria-label="Перейти в Telegram-канал Synt4xErr0r"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Перейти в Telegram</span></a>
+    <div class="tgrow"><code>t.me/Synt4xErr0rr</code><button id="cp" type="button">Скопировать ссылку</button></div>
+    <small>Нажмите «Подписаться» и включите уведомления, чтобы не пропустить дату выхода.</small>
+  </section>
+
+  <footer class="rv">сделано в неоне · <span>Synt4xErr0r</span></footer>
+</main>
+
+
+<a class="fab" id="fab" href="https://t.me/Synt4xErr0rr" target="_blank" rel="noopener noreferrer" aria-label="Telegram-канал"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg><span>Telegram</span></a>
+<div class="cz" id="cz">
+  <button id="cb" aria-label="Кастомизация" aria-expanded="false">⚙</button>
+  <div class="pn">
+    <label>Оттенок неона</label>
+    <div class="sw" id="sw"></div>
+    <label>Яркость свечения</label>
+    <input type="range" id="gl" min="0" max="150" value="100">
+    <div class="tg"><span>Анимации</span><button id="an" class="a">вкл</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement,cz=document.getElementById('cz');
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  var hue=parseInt(get('h'),10); if(isNaN(hue))hue=275;
+  var gl=parseInt(get('g'),10); if(isNaN(gl))gl=100;
+  var calm=get('c')==='1';
+  var hues=[275,290,255,310,235,330];
+  var sw=document.getElementById('sw');
+  function applyHue(h){hue=h;root.style.setProperty('--h',h);set('h',h);
+    [].forEach.call(sw.children,function(b){b.classList.toggle('a',+b.dataset.c===h)});}
+  hues.forEach(function(h){var b=document.createElement('button');b.dataset.c=h;b.style.setProperty('--c',h);b.setAttribute('aria-label','Оттенок '+h);
+    b.onclick=function(){applyHue(h)};sw.appendChild(b)});
+  var g=document.getElementById('gl');g.value=gl;
+  function applyGl(v){root.style.setProperty('--glow',v/100);set('g',v)}
+  g.oninput=function(){applyGl(+g.value)};
+  var an=document.getElementById('an');
+  function applyCalm(){document.body.classList.toggle('calm',calm);an.textContent=calm?'выкл':'вкл';an.classList.toggle('a',!calm);set('c',calm?'1':'0')}
+  an.onclick=function(){calm=!calm;applyCalm()};
+  var cb=document.getElementById('cb');
+  cb.onclick=function(){var o=cz.classList.toggle('open');cb.setAttribute('aria-expanded',o)};
+  applyHue(hue);applyGl(gl);applyCalm();
+
+  // telegram link helpers
+  var cp=document.getElementById('cp'),fab=document.getElementById('fab'),TG='https://t.me/Synt4xErr0rr';
+  function cpOk(){cp.textContent='Скопировано ✓';setTimeout(function(){cp.textContent='Скопировать ссылку'},1800)}
+  function cpFb(){var t=document.createElement('textarea');t.value=TG;document.body.appendChild(t);t.select();try{document.execCommand('copy');cpOk()}catch(e){}document.body.removeChild(t)}
+  cp.onclick=function(){try{navigator.clipboard.writeText(TG).then(cpOk,cpFb)}catch(e){cpFb()}};
+  function fabTick(){fab.classList.toggle('show',scrollY>420)}
+  addEventListener('scroll',fabTick,{passive:true});fabTick();
+
+  // typing
+  var words=['скоро выйдет скрипт','Murder Mystery 2','следите в Telegram'],wi=0,ci=0,del=false,ty=document.getElementById('ty');
+  function tick(){var w=words[wi];
+    if(!del){ci++;ty.textContent=w.slice(0,ci);if(ci===w.length){del=true;return setTimeout(tick,1600)}}
+    else{ci--;ty.textContent=w.slice(0,ci);if(ci===0){del=false;wi=(wi+1)%words.length}}
+    setTimeout(tick,del?35:70)}
+  tick();
+
+  // reveal
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
+    els.forEach(function(e){io.observe(e)});
+  }else els.forEach(function(e){e.classList.add('on')});
+
+  // particles
+  var cv=document.getElementById('fx'),cx=cv.getContext('2d'),W,H,ps=[];
+  function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}
+  size();addEventListener('resize',size);
+  for(var i=0;i<46;i++)ps.push({x:Math.random(),y:Math.random(),r:Math.random()*2+.6,s:Math.random()*.0004+.00015,d:Math.random()*6});
+  function draw(t){
+    if(!calm){cx.clearRect(0,0,W,H);
+      ps.forEach(function(p){p.y-=p.s;if(p.y<-.02){p.y=1.02;p.x=Math.random()}
+        var x=(p.x+Math.sin(t/2000+p.d)*.02)*W,y=p.y*H;
+        cx.beginPath();cx.arc(x,y,p.r,0,6.283);
+        cx.fillStyle='hsla('+(hue+(p.d*8))+',100%,70%,'+(.35+.4*Math.sin(t/700+p.d))*gl/100+')';
+        cx.shadowBlur=12*gl/100;cx.shadowColor='hsl('+hue+',100%,65%)';cx.fill()})}
+    requestAnimationFrame(draw)}
+  requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>
